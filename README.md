@@ -33,7 +33,7 @@ CKA & CKS certified · Conference speaker · Open source contributor
 - [ai-dynamo/frontend-crates](https://github.com/ai-dynamo/frontend-crates) — *2 weeks ago*
 - [surajssd/surajssd.github.io](https://github.com/surajssd/surajssd.github.io) — *2 weeks ago*
 - [surajssd/blog_contents](https://github.com/surajssd/blog_contents) — *2 weeks ago*
-- [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) — *2 weeks ago*
+- [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) — *3 weeks ago*
 
 </td>
 </tr>
