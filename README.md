@@ -42,7 +42,7 @@ CKA & CKS certified · Conference speaker · Open source contributor
 #### 🔀 Recent Pull Requests
 
 
-- [fix(renderer): preserve direct reasoning effort fallbacks for Kimi and Beam](https://github.com/ai-dynamo/frontend-crates/pull/820) on [ai-dynamo/frontend-crates](https://github.com/ai-dynamo/frontend-crates) — *today*
+- [fix(renderer): preserve direct reasoning effort fallbacks for Kimi and Beam](https://github.com/ai-dynamo/frontend-crates/pull/820) on [ai-dynamo/frontend-crates](https://github.com/ai-dynamo/frontend-crates) — *1 day ago*
 - [feat(renderer): make default thinking effort instructions optional (DIS-3576)](https://github.com/ai-dynamo/frontend-crates/pull/668) on [ai-dynamo/frontend-crates](https://github.com/ai-dynamo/frontend-crates) — *2 weeks ago*
 - [fix(multimodal): preserve image pixel limit errors](https://github.com/ai-dynamo/dynamo/pull/18923) on [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) — *3 weeks ago*
 - [feat(kv-router): preserve opt-in dump eligibility (2c)](https://github.com/ai-dynamo/dynamo/pull/16432) on [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) — *1 month ago*
