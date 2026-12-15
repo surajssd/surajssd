@@ -29,8 +29,8 @@ CKA & CKS certified · Conference speaker · Open source contributor
 #### 🔨 Recent Contributions
 
 
-- [surajssd/dotfiles](https://github.com/surajssd/dotfiles) — *2 days ago*
-- [ai-dynamo/frontend-crates](https://github.com/ai-dynamo/frontend-crates) — *2 weeks ago*
+- [surajssd/dotfiles](https://github.com/surajssd/dotfiles) — *1 day ago*
+- [ai-dynamo/frontend-crates](https://github.com/ai-dynamo/frontend-crates) — *3 weeks ago*
 - [surajssd/surajssd.github.io](https://github.com/surajssd/surajssd.github.io) — *3 weeks ago*
 - [surajssd/blog_contents](https://github.com/surajssd/blog_contents) — *3 weeks ago*
 - [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) — *3 weeks ago*
@@ -42,8 +42,8 @@ CKA & CKS certified · Conference speaker · Open source contributor
 #### 🔀 Recent Pull Requests
 
 
-- [fix(renderer): preserve direct reasoning effort fallbacks for Kimi and Beam](https://github.com/ai-dynamo/frontend-crates/pull/820) on [ai-dynamo/frontend-crates](https://github.com/ai-dynamo/frontend-crates) — *2 days ago*
-- [feat(renderer): make default thinking effort instructions optional (DIS-3576)](https://github.com/ai-dynamo/frontend-crates/pull/668) on [ai-dynamo/frontend-crates](https://github.com/ai-dynamo/frontend-crates) — *2 weeks ago*
-- [fix(multimodal): preserve image pixel limit errors](https://github.com/ai-dynamo/dynamo/pull/18923) on [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) — *3 weeks ago*
+- [fix(renderer): preserve direct reasoning effort fallbacks for Kimi and Beam](https://github.com/ai-dynamo/frontend-crates/pull/820) on [ai-dynamo/frontend-crates](https://github.com/ai-dynamo/frontend-crates) — *4 days ago*
+- [feat(renderer): make default thinking effort instructions optional (DIS-3576)](https://github.com/ai-dynamo/frontend-crates/pull/668) on [ai-dynamo/frontend-crates](https://github.com/ai-dynamo/frontend-crates) — *3 weeks ago*
+- [fix(multimodal): preserve image pixel limit errors](https://github.com/ai-dynamo/dynamo/pull/18923) on [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) — *4 weeks ago*
 - [feat(kv-router): preserve opt-in dump eligibility (2c)](https://github.com/ai-dynamo/dynamo/pull/16432) on [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) — *2 months ago*
 - [feat(kv-router): classify shared-cache event eligibility (2b)](https://github.com/ai-dynamo/dynamo/pull/16431) on [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) — *2 months ago*
